@@ -1,0 +1,4 @@
+# app-ads.txt da MMindex
+# Quando a conta AdMob existir, troque pub-0000000000000000 pelo seu ID de editor
+# (AdMob > Apps > app-ads.txt mostra a linha pronta) e tire o "#" da linha abaixo.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

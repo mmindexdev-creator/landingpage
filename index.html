@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MMindex — Arduino, ESP32 e robótica educacional</title>
+  <meta name="description" content="Projetos de automação com Arduino e ESP32, robótica educacional para escolas e apps Android para controlar seus projetos. Criadora do app Arduino Car Ultimate.">
+  <meta name="theme-color" content="#0b0e13">
+  <meta property="og:title" content="MMindex — Arduino, ESP32 e robótica educacional">
+  <meta property="og:description" content="Do protótipo ao app: automação, robótica educacional e controle pelo celular.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/config.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ===================== NAVEGAÇÃO ===================== -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="MMindex — início">
+      <img src="assets/logo-mark.svg" alt=""><span class="wm">MM<span>index</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#educacional">Robótica educacional</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#app">App</a>
+      <a class="btn btn-primary" href="#contato">Fale comigo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="topo">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Arduino · ESP32 · Robótica educacional</span>
+      <h1>Ideias que viram <em class="grad-text">circuitos que funcionam.</em></h1>
+      <p class="lead">Desenvolvo automação com Arduino e ESP32, levo robótica educacional para escolas e feiras, e crio apps que controlam tudo direto do celular.</p>
+      <div class="cta">
+        <a class="btn btn-primary" data-contact="whatsapp" href="#contato">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Conversar no WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#app">Conhecer o app</a>
+      </div>
+      <ul class="chips">
+        <li>Arduino Uno · Mega · Nano</li>
+        <li>ESP32 · Wi‑Fi · Bluetooth</li>
+        <li>Sensores &amp; atuadores</li>
+        <li>Apps Android</li>
+      </ul>
+    </div>
+
+    <!-- arte animada: placa central ligada a 4 módulos -->
+    <svg class="hero-art" viewBox="0 0 520 440" role="img" aria-label="Placa microcontroladora ligada a LED, motor, Wi-Fi e servo">
+      <defs>
+        <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E0C2"/><stop offset="1" stop-color="#00A3FF"/></linearGradient>
+        <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1f2735"/></pattern>
+        <radialGradient id="ledg"><stop offset="0" stop-color="#FFB547" stop-opacity=".9"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect x="1" y="1" width="518" height="438" rx="28" fill="url(#dots)" stroke="#1c2330"/>
+
+      <!-- trilhas -->
+      <path class="trace" d="M215 200H130V90H96"/>
+      <path class="trace" d="M215 240H130V350H96"/>
+      <path class="trace" d="M305 200H390V90H424"/>
+      <path class="trace" d="M305 240H390V350H424"/>
+      <path class="pulse"    d="M215 200H130V90H96"/>
+      <path class="pulse d2" d="M305 200H390V90H424"/>
+      <path class="pulse d3" d="M215 240H130V350H96"/>
+      <path class="pulse d4" d="M305 240H390V350H424"/>
+
+      <!-- placa e chip -->
+      <rect x="168" y="138" width="184" height="164" rx="20" fill="#121720" stroke="#263042" stroke-width="2"/>
+      <g stroke="#3a4556" stroke-width="3" stroke-linecap="round">
+        <path d="M205 196h10M205 208h10M205 220h10M205 232h10M205 244h10"/>
+        <path d="M305 196h10M305 208h10M305 220h10M305 232h10M305 244h10"/>
+      </g>
+      <rect x="215" y="180" width="90" height="80" rx="12" fill="#0b0e13" stroke="url(#hg)" stroke-width="2.5"/>
+      <circle cx="227" cy="192" r="3.2" fill="#FFB547"/>
+      <path d="M240 240v-28l20 18 20-18v28" fill="none" stroke="url(#hg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="260" y="284" text-anchor="middle" class="node-label">MMINDEX · CORE</text>
+
+      <!-- LED -->
+      <circle cx="70" cy="90" r="44" fill="url(#ledg)" class="led-glow"/>
+      <circle cx="70" cy="90" r="28" fill="#151a22" stroke="#263042" stroke-width="2"/>
+      <circle cx="70" cy="90" r="11" fill="#FFB547" class="led-glow"/>
+      <text x="70" y="140" text-anchor="middle" class="node-label">LED · D13</text>
+
+      <!-- Motor -->
+      <circle cx="70" cy="350" r="28" fill="#151a22" stroke="#263042" stroke-width="2"/>
+      <g class="spin">
+        <circle cx="70" cy="350" r="15" fill="none" stroke="#00E0C2" stroke-width="2.5"/>
+        <path d="M70 335v30M55 350h30" stroke="#00E0C2" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <text x="70" y="400" text-anchor="middle" class="node-label">MOTOR · M1</text>
+
+      <!-- Wi-Fi -->
+      <circle cx="450" cy="90" r="28" fill="#151a22" stroke="#263042" stroke-width="2"/>
+      <circle cx="450" cy="101" r="3" fill="#00A3FF"/>
+      <path class="wave"    d="M443 94a10 10 0 0 1 14 0" fill="none" stroke="#00A3FF" stroke-width="2.5" stroke-linecap="round"/>
+      <path class="wave w2" d="M438 88a17 17 0 0 1 24 0" fill="none" stroke="#00A3FF" stroke-width="2.5" stroke-linecap="round"/>
+      <path class="wave w3" d="M433 82a24 24 0 0 1 34 0" fill="none" stroke="#00A3FF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="450" y="140" text-anchor="middle" class="node-label">WI‑FI · ESP32</text>
+
+      <!-- Servo -->
+      <circle cx="450" cy="350" r="28" fill="#151a22" stroke="#263042" stroke-width="2"/>
+      <g class="swing">
+        <path d="M450 350v-19" stroke="#00E0C2" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <circle cx="450" cy="350" r="5" fill="#00E0C2"/>
+      <text x="450" y="400" text-anchor="middle" class="node-label">SERVO · D9</text>
+    </svg>
+  </div>
+</section>
+
+<!-- ===================== SERVIÇOS ===================== -->
+<section id="servicos" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">O que a MMindex faz</span>
+      <h2>Do sensor ao celular, a gente liga as pontas.</h2>
+      <p class="lead">Projetos sob medida para escolas, makers e pequenos negócios: você traz a ideia, eu entrego o circuito, o código e a explicação.</p>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+        <h3>Automação com Arduino</h3>
+        <p>Sensores, relés, displays, motores e temporizadores para automatizar rotinas de verdade: sinais escolares, irrigação, controle de acesso.</p>
+      </article>
+      <article class="card">
+        <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/></svg></div>
+        <h3>IoT com ESP32</h3>
+        <p>Projetos conectados com Wi‑Fi e Bluetooth, painéis web para acompanhar e comandar tudo de qualquer lugar.</p>
+      </article>
+      <article class="card">
+        <div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg></div>
+        <h3>Robótica educacional</h3>
+        <p>Oficinas, projetos para feiras e formação de professores, com material didático e desafios que prendem a atenção.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+        <h3>Apps &amp; controle</h3>
+        <p>Apps Android que conversam com seu projeto por Bluetooth ou Wi‑Fi, com interface pensada para quem vai usar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESSO ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Todo projeto começa no pino&nbsp;1.</h2>
+      <p class="lead">O ponto no canto do chip marca o primeiro pino, de onde tudo parte. É a ideia por trás do nome MMindex: começar certo e seguir em ordem.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="pin">01</div><h3>Ideia</h3><p>Conversamos sobre o objetivo, o público e o orçamento. Sai daqui uma lista clara do que o projeto precisa fazer.</p></div>
+      <div class="step"><div class="pin">02</div><h3>Protótipo</h3><p>Montagem na protoboard ou simulação, escolha de placa, sensores e alimentação.</p></div>
+      <div class="step"><div class="pin">03</div><h3>Código</h3><p>Programação comentada e testada, com mapa de ligações para qualquer pessoa conseguir montar de novo.</p></div>
+      <div class="step"><div class="pin">04</div><h3>Entrega</h3><p>Projeto funcionando, documentação e, se for para escola, uma aula para quem vai usar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCACIONAL ===================== -->
+<section id="educacional" class="alt">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Robótica educacional</span>
+      <h2>Aprender programando coisas que <span class="grad-text">se mexem</span>.</h2>
+      <p class="lead">Quando o código acende um LED ou faz um carrinho andar, a lógica deixa de ser abstrata. É assim que a robótica entra na sala de aula.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><strong>Oficinas maker</strong>: do primeiro LED ao robô seguidor de linha, em trilhas por nível.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><strong>Projetos para feiras</strong>: ideias com impacto, montadas junto com os alunos.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><strong>Desafios e torneios</strong>: pistas, placares eletrônicos e competições de carrinhos.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><strong>Formação de professores</strong>: Arduino, ESP32 e impressão 3D sem medo.</span></li>
+      </ul>
+    </div>
+    <div class="code-card" aria-label="Exemplo de código Arduino">
+      <div class="code-bar"><i></i><i></i><i></i><span>carrinho.ino</span></div>
+<pre><span class="c">// comando chega pelo Bluetooth e o carrinho obedece</span>
+<span class="k">void</span> <span class="f">loop</span>() {
+  <span class="k">if</span> (bt.<span class="f">available</span>()) {
+    <span class="t">char</span> cmd = bt.<span class="f">read</span>();
+    <span class="k">switch</span> (cmd) {
+      <span class="k">case</span> <span class="s">'F'</span>: <span class="f">frente</span>(velocidade);  <span class="k">break</span>;
+      <span class="k">case</span> <span class="s">'B'</span>: <span class="f">re</span>(velocidade);      <span class="k">break</span>;
+      <span class="k">case</span> <span class="s">'L'</span>: <span class="f">esquerda</span>();         <span class="k">break</span>;
+      <span class="k">case</span> <span class="s">'R'</span>: <span class="f">direita</span>();          <span class="k">break</span>;
+      <span class="k">default</span>:  <span class="f">parar</span>();
+    }
+    ultimoComando = <span class="f">millis</span>();
+  }
+  <span class="k">if</span> (<span class="f">millis</span>() - ultimoComando &gt; <span class="n">700</span>) <span class="f">parar</span>(); <span class="c">// segurança</span>
+}</pre>
+      <div class="serial"><b>Monitor serial ›</b> F F F R R S <span class="cursor"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJETOS =====================
+     Edite os cards abaixo à vontade: título, texto e tags. -->
+<section id="projetos">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Projetos</span>
+      <h2>Alguns circuitos que já saíram da bancada.</h2>
+    </div>
+    <div class="grid g3">
+      <article class="card project">
+        <div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+        <h3>Sinal escolar automático</h3>
+        <p>Toca músicas e avisos nos horários certos, com relógio de tempo real e display.</p>
+        <div class="tags"><span>Arduino Mega</span><span>RTC</span><span>MP3</span></div>
+      </article>
+      <article class="card project">
+        <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg></div>
+        <h3>Controle de acesso RFID</h3>
+        <p>Cartões e tags para registrar presença e liberar recursos na escola.</p>
+        <div class="tags"><span>Arduino Mega</span><span>RFID</span></div>
+      </article>
+      <article class="card project">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg></div>
+        <h3>Aquaponia monitorada</h3>
+        <p>Bomba, temperatura, pH e alimentação programada para um ecossistema equilibrado.</p>
+        <div class="tags"><span>Arduino Uno</span><span>Sensores</span><span>LCD</span></div>
+      </article>
+      <article class="card project">
+        <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 12h6l2-4 2 8 2-4h4"/></svg></div>
+        <h3>Pista de desafios</h3>
+        <p>Pista para feiras de robótica com sensores, placar e painel ao vivo no navegador.</p>
+        <div class="tags"><span>ESP32</span><span>Painel web</span></div>
+      </article>
+      <article class="card project">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Alimentador automático</h3>
+        <p>Servo dosando ração em horários definidos, com controle pelo celular via Wi‑Fi.</p>
+        <div class="tags"><span>ESP32</span><span>Servo</span><span>IoT</span></div>
+      </article>
+      <article class="card project">
+        <div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V4a2 2 0 1 0-4 0v10.8a4 4 0 1 0 4 0Z"/></svg></div>
+        <h3>Estufa controlada</h3>
+        <p>Desidratadora com aquecimento e ventilação comandados por temperatura e umidade.</p>
+        <div class="tags"><span>Arduino Mega</span><span>Relés</span><span>DHT</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APP ===================== -->
+<section id="app" class="alt">
+  <div class="wrap">
+    <div class="app-box">
+      <div style="position:relative;z-index:1">
+        <span class="badge-soon">● Em breve na Google Play</span>
+        <h2>Arduino Car Ultimate</h2>
+        <p class="lead">O controle de carrinho Arduino que eu queria ter: limpo, rápido e do seu jeito. Sem anúncio enquanto você pilota.</p>
+        <ul class="features">
+          <li>Bluetooth HC‑05, HC‑06, HM‑10 e ESP32</li>
+          <li>HUD 100% editável</li>
+          <li>Cruz, joystick, botões e inclinação</li>
+          <li>Velocidade PWM e velocímetro</li>
+          <li>Gerador de código para Uno, Mega, Nano e ESP32</li>
+          <li>Mapa de ligações dentro do app</li>
+        </ul>
+        <div class="cta" style="display:flex;gap:14px;flex-wrap:wrap">
+          <span class="btn btn-primary" aria-disabled="true">Em breve na Google Play</span>
+          <a class="btn btn-ghost" href="privacidade.html">Política de privacidade</a>
+        </div>
+      </div>
+      <div class="phone" aria-label="Tela do app Arduino Car Ultimate">
+        <div class="hud">
+          <div class="dpad"><b></b><b></b><b></b><b></b></div>
+          <svg class="gauge" viewBox="0 0 100 60" aria-hidden="true">
+            <path d="M10 55a40 40 0 0 1 80 0" fill="none" stroke="#263042" stroke-width="8" stroke-linecap="round"/>
+            <path d="M10 55a40 40 0 0 1 62-33" fill="none" stroke="url(#hg)" stroke-width="8" stroke-linecap="round"/>
+            <text x="50" y="52" text-anchor="middle" fill="#E8EDF4" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="18">68%</text>
+          </svg>
+          <div class="btns"><i></i><i></i><i></i><i></i></div>
+          <div class="speed"></div>
+          <div class="mon">› R  › R  › 7  › W  › S</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section id="contato">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Contato</span>
+      <h2>Bora tirar sua ideia da gaveta?</h2>
+      <p class="lead">Escolas, eventos, makers e empresas: me chama e a gente conversa sobre o projeto.</p>
+    </div>
+    <div class="contact-grid">
+      <a class="contact" data-contact="whatsapp" href="#">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></div>
+        <div><small>WhatsApp</small><strong data-contact-text>—</strong></div>
+      </a>
+      <a class="contact" data-contact="instagram" href="#">
+        <div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></div>
+        <div><small>Instagram</small><strong data-contact-text>—</strong></div>
+      </a>
+      <a class="contact" data-contact="email" href="#">
+        <div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <div><small>E-mail</small><strong data-contact-text>—</strong></div>
+      </a>
+    </div>
+    <div class="cta-band">
+      <h3 style="font-size:1.5rem">Tem uma feira, oficina ou projeto chegando?</h3>
+      <p style="color:var(--text2)">Quanto antes a gente conversar, mais tempo sobra para testar.</p>
+      <a class="btn btn-primary" data-contact="whatsapp" href="#">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="assets/logo-mark.svg" alt="" style="width:30px;height:30px"><span class="wm">MM<span>index</span></span></a>
+    <nav>
+      <a href="privacidade.html">Política de privacidade</a>
+      <a href="marca.html">Identidade visual</a>
+      <a data-contact="email" href="#">E-mail</a>
+    </nav>
+    <span>© <span data-year>2026</span> MMindex · <span data-city>Brasil</span></span>
+  </div>
+</footer>
+</body>
+</html>

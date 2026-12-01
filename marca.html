@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identidade visual — MMindex</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin: 20px 0; }
+    .sw { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+    .sw div { height: 86px; }
+    .sw p { margin: 0; padding: 10px 12px; font: 500 .8rem/1.4 var(--f-mono); color: var(--text2); }
+    .sw p b { display: block; color: var(--text); font-family: var(--f-body); }
+    .logos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
+    .logos > div { border-radius: 16px; border: 1px solid var(--line); padding: 36px; display: grid; place-items: center; min-height: 170px; }
+    .on-light { background: #f4f6f9; }
+    .word { font: 700 2.2rem/1 var(--f-head); letter-spacing: -.02em; display: flex; align-items: center; gap: 12px; }
+    .word b { font-weight: 400; color: var(--accent); }
+    .on-light .word { color: #0e1116; }
+    .on-light .word b { color: #00897a; }
+    .type-row { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+    .type-row small { font: 500 .8rem var(--f-mono); color: var(--text2); }
+    @media (max-width: 700px) { .logos { grid-template-columns: 1fr; } .type-row { grid-template-columns: 1fr; } }
+  </style>
+  <script src="assets/config.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt=""><span class="wm">MM<span>index</span></span></a>
+    <nav class="nav-links" style="position:static;transform:none;flex-direction:row;padding:0;background:none;border:0"><a href="index.html">← Voltar ao site</a></nav>
+  </div>
+</header>
+
+<main class="doc" style="max-width:980px">
+  <span class="eyebrow">Guia de marca</span>
+  <h1>Identidade visual MMindex</h1>
+
+  <h2>Conceito</h2>
+  <p>Todo chip tem um pequeno ponto num dos cantos: o <strong>índice do pino 1</strong>, que mostra por onde começar a ligar. O símbolo da MMindex é exatamente isso: um chip com o “M” desenhado como trilha de circuito e o ponto âmbar marcando o começo. A mensagem é <em>começar certo, seguir em ordem, fazer funcionar</em>.</p>
+
+  <h2>Logotipo</h2>
+  <div class="logos">
+    <div><div class="word"><img src="assets/logo-mark.svg" alt="" width="56" height="56"><span>MM<b>index</b></span></div></div>
+    <div class="on-light"><div class="word"><img src="assets/logo-mark.svg" alt="" width="56" height="56"><span>MM<b>index</b></span></div></div>
+    <div><img src="assets/logo-mark.svg" alt="Símbolo MMindex" width="96" height="96"></div>
+    <div style="background:var(--grad)"><img src="assets/logo-mark.svg" alt="Símbolo MMindex sobre o gradiente" width="96" height="96"></div>
+  </div>
+  <ul>
+    <li><strong>MM</strong> em peso 700, <strong>index</strong> em peso 400 na cor turquesa. Sempre junto, sem espaço.</li>
+    <li>O símbolo sozinho funciona como ícone de app, avatar e favicon. Arquivos: <code>assets/logo-mark.svg</code> e <code>assets/logo.svg</code>.</li>
+    <li>Respiro mínimo em volta: metade da altura do símbolo. Tamanho mínimo do símbolo: 20 px.</li>
+    <li>Não distorcer, não trocar o ponto âmbar de cor, não aplicar sombra pesada.</li>
+  </ul>
+
+  <h2>Cores</h2>
+  <div class="swatches">
+    <div class="sw"><div style="background:#0b0e13"></div><p><b>Grafite</b>#0B0E13 · fundo</p></div>
+    <div class="sw"><div style="background:#151a22"></div><p><b>Placa</b>#151A22 · superfícies</p></div>
+    <div class="sw"><div style="background:#00c2a8"></div><p><b>Turquesa</b>#00C2A8 · principal</p></div>
+    <div class="sw"><div style="background:#00a3ff"></div><p><b>Azul sinal</b>#00A3FF · apoio</p></div>
+    <div class="sw"><div style="background:#ffb547"></div><p><b>Âmbar LED</b>#FFB547 · destaque</p></div>
+    <div class="sw"><div style="background:#e8edf4"></div><p><b>Papel</b>#E8EDF4 · texto</p></div>
+    <div class="sw"><div style="background:#9aa4b2"></div><p><b>Cinza solda</b>#9AA4B2 · texto 2</p></div>
+    <div class="sw"><div style="background:linear-gradient(135deg,#00e0c2,#00a3ff)"></div><p><b>Gradiente circuito</b>#00E0C2 → #00A3FF</p></div>
+  </div>
+  <p>O âmbar é usado com economia: só para o ponto índice, LEDs e um destaque por tela. Turquesa é a cor de ação (botões, links), a mesma do app Arduino Car Ultimate.</p>
+
+  <h2>Tipografia</h2>
+  <div class="type-row"><small>Títulos · Space Grotesk</small><span style="font:700 2rem/1.1 var(--f-head)">Ideias que viram circuitos.</span></div>
+  <div class="type-row"><small>Texto · Inter</small><span>Desenvolvo automação com Arduino e ESP32 e levo robótica para a sala de aula.</span></div>
+  <div class="type-row"><small>Técnico · JetBrains Mono</small><span class="mono" style="color:var(--accent-hi)">digitalWrite(LED, HIGH); // pino 1</span></div>
+
+  <h2>Tom de voz</h2>
+  <ul>
+    <li><strong>Mão na massa:</strong> frases curtas e verbos de ação (“ligar”, “montar”, “testar”).</li>
+    <li><strong>Didático sem ser infantil:</strong> explica o porquê, sem jargão desnecessário.</li>
+    <li><strong>Próximo:</strong> primeira pessoa e “a gente”, como numa conversa de bancada.</li>
+  </ul>
+
+  <h2>Elementos gráficos</h2>
+  <p>Trilhas de circuito com cantos de 90°, pontos como pads de solda, grade pontilhada de fundo e numeração estilo pino (<span class="mono">01, 02, 03</span>). Ícones de traço fino com cantos arredondados.</p>
+</main>
+
+<footer><div class="wrap"><span>© <span data-year>2026</span> MMindex</span><a href="index.html">Voltar ao site</a></div></footer>
+</body>
+</html>
