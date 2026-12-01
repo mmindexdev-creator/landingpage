@@ -6,7 +6,7 @@ window.MMINDEX = {
   instagram: "mateusmachado5",                 // só o @, sem o símbolo
   whatsapp: "5547991520392",            // DDI + DDD + número, só dígitos (ex.: 5547999998888)
   whatsappMsg: "Olá! Vim pelo site da MMindex e quero conversar sobre um projeto.",
-  email: "contato@mmindex.com",
+  email: "mmindex.dev@gmail.com",
   cidade: "Brasil",                     // aparece no rodapé
   responsavel: "Mateus Machado (MMindex)",               // nome do responsável (ou razão social + CNPJ) na política de privacidade
 };
