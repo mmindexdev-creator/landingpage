@@ -7,7 +7,7 @@ window.MMINDEX = {
   whatsapp: "5547991520392",            // DDI + DDD + número, só dígitos (ex.: 5547999998888)
   whatsappMsg: "Olá! Vim pelo site da MMindex e quero conversar sobre um projeto.",
   email: "mmindex.dev@gmail.com",
-  cidade: "Brasil",                     // aparece no rodapé
+  cidade: "Brusque, SC",                     // aparece no rodapé
   responsavel: "Mateus Machado (MMindex)",               // nome do responsável (ou razão social + CNPJ) na política de privacidade
 };
 
